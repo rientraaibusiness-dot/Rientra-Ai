@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rientra AI | Controllo incassi</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+<a href="index.html">← Presentazione</a>
+<h1>Rientra AI</h1>
+<p>Il controllo degli incassi, senza perdere il controllo dei rapporti.</p>
+</header>
+<main>
+<div class="panel">
+<b>Demo offline — usa soltanto dati sintetici.</b>
+<p>Importa un CSV con colonne <code>cliente,email,fattura,importo,scadenza,stato</code>. Importi in euro con punto decimale; date AAAA-MM-GG. Stati: aperta, pagata, contestata.</p>
+<label for="file">Importa CSV</label> <input type="file" id="file" accept=".csv,text/csv"> <button id="demo">Ripristina esempio</button> <button id="export">Esporta report CSV</button> <a href="esempio_fatture.csv" download>Scarica CSV di esempio</a>
+<p id="error" class="warn" role="alert" hidden>
+</p>
+</div>
+<div class="panel">
+<div id="stats" class="stats">
+</div>
+</div>
+<div class="panel">
+<h2>Fatture e priorità</h2>
+<div class="scroll">
+<table>
+<thead>
+<tr>
+<th>Cliente</th>
+<th>Fattura</th>
+<th>Importo</th>
+<th>Scadenza</th>
+<th>Stato</th>
+<th>Priorità</th>
+<th>Bozza</th>
+</tr>
+</thead>
+<tbody id="rows">
+</tbody>
+</table>
+</div>
+</div>
+<div class="panel">
+<h2>Comunicazione da verificare</h2>
+<textarea aria-label="Bozza del promemoria" id="draft" readonly placeholder="Seleziona una fattura scaduta e aperta">
+</textarea>
+<p>
+<button id="copy">Copia testo</button>
+</p>
+<p id="copy-status" role="status">
+</p>
+<p class="muted">
+<small>Nessuna comunicazione viene inviata. Prima di utilizzare una bozza verificare pagamenti, contestazioni, destinatario e legittimità del trattamento.</small>
+</p>
+</div>
+</main>
+<script type="module" src="assets/demo.mjs">
+</script>
+</body>
+</html>

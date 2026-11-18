@@ -1,0 +1,4 @@
+cliente,email,fattura,importo,scadenza,stato
+"Alfa, Servizi",alfa@example.invalid,A101,450.00,2026-10-10,aperta
+Beta Srl,beta@example.invalid,B102,1200.00,2026-10-30,contestata
+Gamma Srl,gamma@example.invalid,C103,280.00,2026-11-01,pagata
